@@ -4,7 +4,7 @@
 
 🖊️study blog: https://yoda-it-study.tistory.com (pw: 5699)
 
-👩‍💻 [2026 CV](https://docs.google.com/document/d/1tui4vIdD43M0ZHzAp7A6nKwEIX2nLdJ1/edit?usp=sharing&ouid=104315403202662887079&rtpof=true&sd=true)
+👩‍💻 [2026 CV](https://docs.google.com/document/d/1RjJtCJowTMjkf2Udt52DWAVgpS3VkVfJ/edit?usp=sharing&ouid=104315403202662887079&rtpof=true&sd=true)
 
 ### Profile
   * ### ***University*** : Soongsil univ.
