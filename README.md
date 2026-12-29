@@ -1,50 +1,89 @@
-## Hyunna Kim 🌿
-### ML engineer / Data Scientist
-📧mail: hna12@naver.com
+# Hyunna Kim 🌿
 
-🖊️study blog: https://yoda-it-study.tistory.com (pw: 5699)
+### AI Engineer | LLM Agents & Machine Learning
 
-👩‍💻 [2026 CV](https://docs.google.com/document/d/1RjJtCJowTMjkf2Udt52DWAVgpS3VkVfJ/edit?usp=sharing&ouid=104315403202662887079&rtpof=true&sd=true)
+AI engineer with a bioinformatics background. I have taken an EEG-based machine learning model into commercial health screening services, and I now build LLM agents.
 
-### Profile
-  * ### ***University*** : Soongsil univ.
-  * Bachelor degree: 의생명시스템학부 (2016.03 ~ 2020.02)
-  * Master degree: 생명정보학과(통계유전학 연구실) (2020.03 ~ 2022.02)
-  * ### ***Experiences***
-  * 알파코 딥러닝 개발 부트 캠프 2기 (2022.03.07 ~ 2022.09.06)
-  * ### ***Work***
-  * imedisync (2023.03 ~ )
+- 📧mail: hna12@naver.com
+- 🖊️ [Study Blog](https://yoda-it-study.tistory.com)
+- 📄 [CV](https://docs.google.com/document/d/1RjJtCJowTMjkf2Udt52DWAVgpS3VkVfJ/edit?usp=sharing)
 
-### Language
- * Python, R, Bash shell script, MySQL, MATLAB
+---
 
-### Tool
- * PLINK for GWAS(genome wide association study)
- * BeautifulSoup, Selenium for web crawling
- * PyTorch, Tensorflow, Scikit-learn, MMDetection, OpenCV
- 
-### Tasks
- * Master of Science
-   * PLINK
-     * VCF -> BED,BIM,FAM
-     * Quality control (Minor allele frequency, Hardy weinberg equilibrium)
-     * Linkage disequilibrium
-     * Correlation analysis (allele 변화에 따른 gene expression 변화분석)
-   * R
-     * T-test
-     * ANOVA test
-     * Post-Hoc
-     * Clustering
+## Experience
 
- * Alpaco Deep Learning Bootcamp
-   * Web crawling
-   * Machine learning
-   * Deep learning
+### iMediSync Inc. | Researcher
 
-  Category | Project  | Date | Execution Organization | Usage | Link
-  ----------|-----------------|------|-------|-----------------|---------------------|
-  Deep Learning | LG instance segmentation | 2022.08 | Alpaco | MMDetection | [Instance-segmentation project](https://github.com/hna12/LG_instance_segmentation_contest)
-  Deep Learning | Kaggle VinBigData Chest X-ray Abnormalities Detection | 2022.07 | Alpaco | **Faster R-CNN**, YOLOX, EffecientDet | [Object Detection project](https://github.com/hna12/Chest_X-ray_object_detection_project)
-  Deep Learning | Diet service object detection | 2022.05 | Alpaco | YOLOv4 | [mini project3](https://github.com/hna12/Diet_service-Object_detection)
-  Deep Learning | Dog image classification | 2022.04 | Alpaco | Selenium, ResNet50 | [mini project2](https://github.com/hna12/Dog_image_classification)
-  Web Crawling | Where to go for lunch in seongsu | 2022.03 | Alpaco | BeautifulSoup | [mini project1](https://github.com/hna12/Where_to_go_for_lunch_in_seongsu)
+**Mar 2023 – Aug 2025 | EEG-based brain health company, Seoul**
+
+- **Anxiety classification model (commercialized):** Built a soft-voting ensemble of four tree-based models on 382 QEEG features (962 samples). Test F1: 0.89 (normal), 0.87 (anxiety). Presented at OHBM 2025.
+- **EEG trend analysis model:** Modeled EEG changes over repeated measurements with cubic polynomial regression and a conditional outlier rule.
+- **Research data automation:** Automated upload, extraction, and group analysis with Selenium, cutting a multi-hour task to minutes.
+
+---
+
+## Featured Project
+
+### IT Helpdesk AI Agent
+
+**🏆 First Prize, H-Agent Challenge 2026 | Hanwha Systems training program capstone | Team of 6 | Oct – Nov 2026**
+
+An AI helpdesk that answers repeated IT inquiries and routes unresolved or urgent ones to staff as Jira tickets.
+
+**My contributions**
+
+- Designed and implemented the AI decision flow with LangGraph and the Claude API: the LLM proposes category and action, and server rules finalize urgency.
+- Validated LLM outputs against a JSON schema, with one retry and escalation to staff on failure.
+- Added a grounding check that drops any quote not found verbatim in the retrieved documents.
+- Masked sensitive data before storage and before sending text to the LLM.
+
+**Results**
+
+- Second-stage LLM latency: 9.8s → 5.2s, with no accuracy loss on re-evaluation
+- Correct answers on 15 error-focused re-test cases: 1 → 12
+- Final evaluation: 100% classification, 98% urgency, and 74% routing accuracy (88% excluding cases where the agent asked a clarifying question)
+
+**Tech:** Python, FastAPI, LangGraph, Claude API, BGE-M3, pgvector, Cross-Encoder
+
+---
+
+## Earlier Projects
+
+| Project | Date | What I did | Technologies |
+| --- | --- | --- | --- |
+| [LG Chem Instance Segmentation Competition](https://github.com/hna12/LG_instance_segmentation_contest) | Jul – Aug 2022 | Team of 4, 7th of 62 teams. Improved the score from 0.576 to 0.624 | MMDetection, Cascade Mask R-CNN |
+| [VinBigData Chest X-ray Detection](https://github.com/hna12/Chest_X-ray_object_detection_project) | Jun – Jul 2022 | Team of 4. Ran the Faster R-CNN experiments | **Faster R-CNN**, YOLOX, EfficientDet |
+| [Diet Service Object Detection](https://github.com/hna12/Diet_service-Object_detection) | May 2022 | Food object detection | YOLOv4 |
+| [Dog Image Classification](https://github.com/hna12/Dog_image_classification) | Apr 2022 | Image collection and classification | Selenium, ResNet50 |
+| [Where to Go for Lunch in Seongsu](https://github.com/hna12/Where_to_go_for_lunch_in_seongsu) | Mar 2022 | Crawled five review platforms and standardized their rating scales | BeautifulSoup |
+
+---
+
+## Tech Stack
+
+**LLM & AI Agents:** LangGraph, Claude API (Structured Output), RAG (BGE-M3, pgvector, cross-encoder reranking)
+
+**Machine Learning:** scikit-learn, XGBoost, LightGBM, CatBoost, PyTorch, TensorFlow, MMDetection, OpenCV
+
+**Programming & Development:** Python, R, SQL (MySQL), FastAPI, pytest, Git, Linux shell, MATLAB
+
+**Data:** Pandas, NumPy, SciPy, Matplotlib, Seaborn, Selenium, BeautifulSoup
+
+**Bioinformatics:** PLINK (GWAS, genotype quality control, linkage disequilibrium)
+
+---
+
+## Education & Training
+
+**Soongsil University**
+
+- M.S. in Bioinformatics, Statistical Genetics Lab (Mar 2020 – Feb 2022)
+  - Thesis: *Splicing eQTL and Alternative Polyadenylation in Human Cerebellum*
+- B.S. in Systems Biomedical Science (Mar 2016 – Feb 2020)
+
+**Training**
+
+- Intelligent (AI) Agent-Based Service Development Program, Hanwha Systems (Sep – Nov 2026)
+- Big Data-based Deep Learning Bootcamp, Alpaco (Mar – Sep 2022)
+
+**Certifications:** SQLD (2024), ADsP (2022)
